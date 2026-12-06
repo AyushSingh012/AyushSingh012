@@ -22,7 +22,7 @@ LINES = [
     ("~ $ ", "whoami", "#e6edf3"),
     ("", "Ayush Kumar Singh · Full Stack Developer · Bengaluru, India", "#7ee787"),
     ("~ $ ", "cat now.txt", "#e6edf3"),
-    ("", "Building PatchLoop: it fixes vulnerable dependencies for you", "#79c0ff"),
+    ("", "Shipping products people use, and building cool things with AI", "#79c0ff"),
 ]
 
 
