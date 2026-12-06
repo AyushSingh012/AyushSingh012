@@ -7,6 +7,8 @@
   <a href="LEETCODE_URL"><img src="https://img.shields.io/badge/LeetCode-1f1f1f?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ### `~/about`
 
 - 💻 Full stack developer from Bengaluru, India: React, Next.js, Node.js, TypeScript, Python and Java.
@@ -14,6 +16,14 @@
 - 🤖 Building cool things with AI: LLM-powered apps, automation, and ML experiments.
 - 🧩 Practising data structures and algorithms; my solutions sync to [LeetCode](https://github.com/AyushSingh012/LeetCode).
 - 🌱 Into developer tools, open source, and software that's safe by default.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `~/stack`
+
+<img src="./assets/stack.svg" width="100%" alt="Tech stack on three orbits. AI/ML: Python, TensorFlow, scikit-learn, OpenCV, Gemini, Streamlit. Web: JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind, Vite. Data, cloud and tools: MongoDB, PostgreSQL, AWS, Docker, Git, GitHub Actions, Vercel." />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `~/projects`
 
@@ -54,11 +64,7 @@ synthesized with WebAudio. JavaScript
 
 <sub>Also: an image-based [product recommender](https://github.com/AyushSingh012/Product-Recommendation-System) (deep learning) and [object detection with AWS Rekognition](https://github.com/AyushSingh012/Object-detection-with-aws-rekognition).</sub>
 
-### `~/stack`
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,python,java,html,css,vite,docker,aws,git,githubactions&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Python, Java, HTML, CSS, Vite, Docker, AWS, Git, GitHub Actions" />
-</p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `~/stats`
 
