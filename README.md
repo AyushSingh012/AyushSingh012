@@ -21,7 +21,7 @@
 
 ### `~/stack`
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack on three orbits. AI/ML: Python, TensorFlow, scikit-learn, OpenCV, Gemini, Streamlit. Web: JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind, Vite. Data, cloud and tools: MongoDB, PostgreSQL, AWS, Docker, Git, GitHub Actions, Vercel." />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack on three orbits. Full stack: JavaScript, TypeScript, React, Next.js, Node.js, Express, Tailwind, Vite. AI/ML: Python, TensorFlow, scikit-learn, OpenCV, Gemini, Streamlit. Data, cloud and tools: MongoDB, PostgreSQL, AWS, Docker, Git, GitHub Actions, Vercel." />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 

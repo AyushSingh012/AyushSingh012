@@ -25,15 +25,7 @@ BLUE, GREEN, AMBER, WHITE = "#79c0ff", "#7ee787", "#e3b341", "#e6edf3"
 
 # (name, colour, rx, ry, seconds per lap, clockwise, [(label, icon file, logo colour)])
 ORBITS = [
-    ("AI / ML", BLUE, 170, 78, 34, True, [
-        ("Python", "python", "#3776AB"),
-        ("TensorFlow", "tensorflow", "#FF6F00"),
-        ("scikit-learn", "scikitlearn", "#F7931E"),
-        ("OpenCV", "opencv", "#7C64F0"),
-        ("Gemini", "googlegemini", "#A48FD6"),
-        ("Streamlit", "streamlit", "#FF4B4B"),
-    ]),
-    ("WEB", GREEN, 262, 144, 52, False, [
+    ("FULL STACK", GREEN, 170, 78, 34, True, [
         ("JavaScript", "javascript", "#F7DF1E"),
         ("TypeScript", "typescript", "#3178C6"),
         ("React", "react", "#61DAFB"),
@@ -42,6 +34,14 @@ ORBITS = [
         ("Express", "express", WHITE),
         ("Tailwind", "tailwindcss", "#06B6D4"),
         ("Vite", "vite", "#A06BFF"),
+    ]),
+    ("AI / ML", BLUE, 262, 144, 52, False, [
+        ("Python", "python", "#3776AB"),
+        ("TensorFlow", "tensorflow", "#FF6F00"),
+        ("scikit-learn", "scikitlearn", "#F7931E"),
+        ("OpenCV", "opencv", "#7C64F0"),
+        ("Gemini", "googlegemini", "#A48FD6"),
+        ("Streamlit", "streamlit", "#FF4B4B"),
     ]),
     ("DATA · CLOUD · TOOLS", AMBER, 350, 210, 76, True, [
         ("MongoDB", "mongodb", "#47A248"),
@@ -56,10 +56,10 @@ ORBITS = [
 
 CHIP_ROWS = [
     ("LANGUAGES", WHITE, ["Python", "JavaScript", "TypeScript", "Java", "SQL", "HTML / CSS"]),
+    ("FULL STACK", GREEN, ["React", "Next.js", "Node.js", "Express", "Tailwind", "Socket.io",
+                    "REST APIs"]),
     ("AI / ML", BLUE, ["LLM apps", "Gemini API", "TensorFlow", "Keras", "scikit-learn",
                        "OpenCV"]),
-    ("WEB", GREEN, ["React", "Next.js", "Node.js", "Express", "Tailwind", "Socket.io",
-                    "REST APIs"]),
     ("DATA · CLOUD · TOOLS", AMBER, ["MongoDB", "PostgreSQL", "AWS", "Vercel", "Docker",
                                      "GitHub Actions", "PyPI"]),
 ]
@@ -126,8 +126,8 @@ def build() -> str:
     chips, bottom = _chips(CY + 262)
     H = int(bottom + 14)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Tech stack on three orbits: AI and ML, web, and data, cloud and tools">
-  <title>Tech stack: AI / ML, Web, Data · Cloud · Tools</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Tech stack on three orbits: full stack, AI and ML, and data, cloud and tools">
+  <title>Tech stack: Full Stack, AI / ML, Data · Cloud · Tools</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
