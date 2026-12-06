@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="LEETCODE_URL"><img src="https://img.shields.io/badge/LeetCode-1f1f1f?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://www.linkedin.com/in/another-ayush/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/trevoralien/"><img src="https://img.shields.io/badge/LeetCode-1f1f1f?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -14,7 +14,7 @@
 - 💻 Full stack developer from Bengaluru, India: React, Next.js, Node.js, TypeScript, Python and Java.
 - 🚀 I like taking an idea all the way to a shipped product: frontend, backend, deploys and CI.
 - 🤖 Building cool things with AI: LLM-powered apps, automation, and ML experiments.
-- 🧩 Practising data structures and algorithms; my solutions sync to [LeetCode](https://github.com/AyushSingh012/LeetCode).
+- 🧩 Practising data structures and algorithms on [LeetCode](https://leetcode.com/u/trevoralien/); my solutions sync to [this repo](https://github.com/AyushSingh012/LeetCode).
 - 🌱 Into developer tools, open source, and software that's safe by default.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
