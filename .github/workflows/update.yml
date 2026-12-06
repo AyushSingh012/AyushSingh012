@@ -34,8 +34,8 @@ jobs:
           cp dist/pacman-contribution-graph.svg assets/generated/pacman-light.svg
           cp dist/pacman-contribution-graph-dark.svg assets/generated/pacman-dark.svg
           rm -rf dist
-          # Drop the generation timestamp so an unchanged graph does not mean a new commit.
-          sed -i -E 's# on [^<]*</desc>#</desc>#' assets/generated/pacman-*.svg
+          # Drop the generation timestamps so an unchanged graph does not mean a new commit.
+          sed -i -E -e 's# on [^<]*</desc>#</desc>#' -e 's#<generatedOn>[^<]*</generatedOn>##' assets/generated/pacman-*.svg
 
       - name: Stats card
         env:
