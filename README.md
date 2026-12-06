@@ -73,8 +73,8 @@ synthesized with WebAudio. JavaScript
 ### `~/contributions`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/snake-dark.svg" />
-  <img src="./assets/generated/snake-light.svg" width="100%" alt="A snake eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/pacman-dark.svg" />
+  <img src="./assets/generated/pacman-light.svg" width="100%" alt="Pac-Man eating my contribution graph" />
 </picture>
 
 <sub>Images refresh daily via GitHub Actions.</sub>

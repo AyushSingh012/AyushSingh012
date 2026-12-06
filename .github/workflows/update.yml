@@ -1,6 +1,6 @@
 name: Update profile images
 
-# Redraws the contribution snake and the stats card every day, and on demand.
+# Redraws the Pac-Man contribution graph and the stats card every day, and on demand.
 on:
   schedule:
     - cron: "17 3 * * *"   # daily, 03:17 UTC
@@ -22,13 +22,20 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
+      - name: Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@v5.0.0
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/generated/snake-dark.svg?palette=github-dark&color_snake=#7ee787
-            assets/generated/snake-light.svg?color_snake=#2da44e
+          games: pacman
+
+      - name: Move Pac-Man images into assets
+        run: |
+          mkdir -p assets/generated
+          cp dist/pacman-contribution-graph.svg assets/generated/pacman-light.svg
+          cp dist/pacman-contribution-graph-dark.svg assets/generated/pacman-dark.svg
+          rm -rf dist
+          # Drop the generation timestamp so an unchanged graph does not mean a new commit.
+          sed -i -E 's# on [^<]*</desc>#</desc>#' assets/generated/pacman-*.svg
 
       - name: Stats card
         env:
